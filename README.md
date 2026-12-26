@@ -1,4 +1,4 @@
-<img src="./hossain rajib.png" alt="hossain rajib image">
+<img src="./Muhammad Rajib.png" alt="hossain rajib image">
 <br>
 
 ## Hi 👋, I'm Hossain Rajib, a full-stack developer. I build things with JavaScript, React, and Node.js.
